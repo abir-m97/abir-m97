@@ -16,6 +16,7 @@ My Skills
 * HTML & CSS
 * JavaScript
 * React
+* TypeScript
 * UX principles
 * Responsive Web Design
 * Git & GitHub
