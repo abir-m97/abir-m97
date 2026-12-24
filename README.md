@@ -1,16 +1,26 @@
-## Hi there 👋
+Hello! 
+I’m a Web Development student specializing in UX and E-commerce in Sweden.
+I’m particularly interested in the e-commerce industry, digital content management, product administration, and creating user-friendly online shopping experiences.
 
-<!--
-**abir-m97/abir-m97** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My Interests
 
-Here are some ideas to get you started:
+* E-commerce and online stores
+* CMS and content management
+* Product administration
+* Product information and digital merchandising
+* UX and user experience
+* Website content and optimization
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My Skills
+
+* HTML & CSS
+* JavaScript
+* React
+* UX principles
+* Responsive Web Design
+* Git & GitHub
+
+Career Goals
+
+I’m looking for a LIA internship where I can develop my skills in e-commerce, CMS, product management, and digital content.
+I’m excited to learn new systems, contribute to projects, and gain practical experience in the e-commerce industry.
